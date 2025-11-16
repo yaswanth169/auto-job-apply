@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "rajgopal@jobvita.com",
+      "name": "Rajgopal Iyer",
+      "role": "recruiter",
+      "company": "JobVita Inc.",
+      "avatar": null,
+      "phone": "+1 (555) 123-4567",
+      "location": "San Francisco, CA",
+      "createdAt": "2025-01-15T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "email": "bhuvaneshnaidu510@gmail.com",
+      "name": "Bhuvanesh Naidu",
+      "role": "applicant",
+      "title": "Senior Software Engineer",
+      "avatar": null,
+      "phone": "+1 (555) 987-6543",
+      "location": "New York, NY",
+      "skills": ["React", "Node.js", "Python", "AWS", "Docker"],
+      "experience": "5 years",
+      "resume": null,
+      "createdAt": "2025-02-01T10:00:00Z"
+    }
+  ]
+}
+
